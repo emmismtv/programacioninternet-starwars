@@ -1,0 +1,129 @@
+body {
+  background: linear-gradient(135deg,rgb(0, 0, 0) 0%, #002a6f 100%);
+  margin: 0;
+  padding: 0;
+  font-family: 'Google Sans', sans-serif;
+  color: white;
+  font-optical-sizing: auto;
+  min-height: 100vh;
+}
+
+h3 {
+  color: #ffc107;
+  text-shadow: 0 0 10px #ffc107;
+}
+
+.form-control {
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 2px solid #ffc107;
+  color: white;
+  transition: all 0.5s ease;
+}
+
+.form-control:focus {
+  background-color: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 10px #ffc107;
+  border-color: #ff9800;
+  color: white;
+}
+
+.form-control::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.label-control {
+  font-weight: bold;
+  color: #ffc107;
+}
+
+.btn-warning {
+  background: linear-gradient(45dg, #ffc107, #ffc300);
+  border: none;
+  color: rgb(0, 0, 0);
+  transition: all 0.3s ease;
+  font-weight: bold;
+}
+
+.btn-warning:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(255, 192, 7, 0.5);
+}
+
+.btn-warning:active {
+  transform: translateY(-1px);
+}
+
+.btn-warning i {
+  transition: transform 0.3s ease;
+}
+
+.btn-warning:hover i {
+  transform: rotate(90deg);
+}
+
+#resultado .card {
+  background: black;
+  border: none;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  animation: fadeIn 0.5s ease-in;
+  margin-top: 15px;
+  margin-bottom: 30px;
+}
+
+.card-title {
+  color: #ffc107;
+  text-shadow: 0 0 10px #ffc107;
+  font-weight: bold;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.card-body {
+  color: white;
+}
+
+.card-body p {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.card-body strong {
+  color: #ffc107;
+}
+
+#resultado img {
+  margin-bottom: 50px;
+}
+
+#resultado img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 30px rgba(255, 193, 7, 0.5);
+}
+
+::-webkit-scrollbar-track {
+  background: black;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ffc107;
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: greenyellow;
+}
+
+.container {
+  animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
